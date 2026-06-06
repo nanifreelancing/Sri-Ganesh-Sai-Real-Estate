@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-gold-400: #E5C158;
+  --color-gold-500: #D4AF37;
+  --color-gold-600: #B5952F;
+  --color-onyx-800: #2A2A2A;
+  --color-onyx-900: #1A1A1A;
+  --color-onyx-950: #0A0A0A;
+  --font-sans: 'Inter', sans-serif;
+  --font-display: 'Outfit', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-onyx-950);
+    color: white;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    letter-spacing: -0.025em;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md transition-colors duration-300 shadow-lg;
+    background-color: var(--color-gold-500);
+    color: var(--color-onyx-950);
+    box-shadow: 0 10px 15px -3px rgba(212, 175, 55, 0.2), 0 4px 6px -2px rgba(212, 175, 55, 0.1);
+  }
+  .btn-primary:hover {
+    background-color: var(--color-gold-400);
+  }
+  
+  .btn-outline {
+    @apply inline-flex items-center justify-center px-6 py-3 border text-base font-medium rounded-md transition-colors duration-300;
+    border-color: var(--color-gold-500);
+    color: var(--color-gold-500);
+  }
+  .btn-outline:hover {
+    background-color: var(--color-gold-500);
+    color: var(--color-onyx-950);
+  }
+
+  .glass-card {
+    @apply backdrop-blur-md rounded-2xl shadow-xl;
+    background-color: rgba(26, 26, 26, 0.6);
+    border: 1px solid var(--color-onyx-800);
+  }
+}
+
+/* Custom Scrollbar for Luxury Vibe */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-onyx-950);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-onyx-800);
+  border-radius: 9999px;
+  transition: background-color 0.3s;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-gold-500);
+}
+
+/* Swiper overrides */
+.swiper-button-next,
+.swiper-button-prev {
+  color: var(--color-gold-500) !important;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--color-gold-500) !important;
+}

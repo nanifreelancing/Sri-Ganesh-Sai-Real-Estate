@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Ramesh Kumar",
+    "role": "Property Investor",
+    "rating": 5,
+    "text": "Sri Ganesh Sai Real Estate helped me find the perfect investment plot in Laveru. Their transparency and documentation process is top-notch.",
+    "date": "2025-08-15"
+  },
+  {
+    "id": 2,
+    "name": "Sita Devi",
+    "role": "Home Buyer",
+    "rating": 5,
+    "text": "We bought our dream residential plot through them. They guided us entirely through the registration process without any hassle.",
+    "date": "2025-09-20"
+  },
+  {
+    "id": 3,
+    "name": "Venkata Rao",
+    "role": "Farmer",
+    "rating": 4,
+    "text": "Purchased 2 acres of agricultural land. The land is very fertile just as they promised. Very trustworthy people in Srikakulam.",
+    "date": "2025-10-05"
+  },
+  {
+    "id": 4,
+    "name": "Priya Sharma",
+    "role": "Business Owner",
+    "rating": 5,
+    "text": "Got a great deal on a commercial property on the highway. High ROI expected. Excellent service and local expertise.",
+    "date": "2025-11-12"
+  }
+]
